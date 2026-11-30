@@ -51,7 +51,7 @@ a {
 }
 
 a:hover {
-    color: darkorange;
+    color: orange;
 }
 
 h1 {
@@ -93,10 +93,27 @@ ring.hotline {
 }
 
 ring.noai {
-    border-width: 1px;
-    border-style: dashed;
-    border-color: white;
-    border-width: 0.2rem;
+    border: 1px dashed white;
+    border-width: 0.15rem;
+}
+
+ring.fedi {
+    border: 1px solid black;
+    background: linear-gradient(
+        to right,
+        rgb(103, 150, 178),
+        rgb(236, 239, 247) 20%,
+        rgb(236, 239, 247) 80%,
+        rgb(103, 150, 178)
+    );
+}
+
+ring.fedi a {
+    color: black;
+}
+
+ring.fedi a:hover {
+    color: darkorange;
 }
 
 ring.indie a:hover, ring.hotline a:hover {

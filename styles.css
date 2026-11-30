@@ -68,9 +68,17 @@ h1 {
     margin-right: 0.25rem;
 }
 
+#btns {
+    max-width: 30rem;
+}
+
 #webrings {
     width: 25rem;
     max-width: 100%;
+}
+
+#webrings summary {
+    cursor: pointer;
 }
 
 ring {
@@ -113,7 +121,18 @@ ring.fedi a {
 }
 
 ring.fedi a:hover {
-    color: darkorange;
+    color: transparent;
+    background: linear-gradient(
+        to right,
+        rgb(197, 53, 43),
+        rgb(221, 146, 66),
+        rgb(252, 214, 72),
+        rgb(85, 198, 137),
+        rgb(57, 169, 215),
+        rgb(116, 76, 209),
+        rgb(175, 69, 248),
+        rgb(218, 81, 171)
+    ) text;
 }
 
 ring.indie a:hover, ring.hotline a:hover {
